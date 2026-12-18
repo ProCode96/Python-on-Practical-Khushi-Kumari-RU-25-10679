@@ -1,0 +1,7 @@
+Before submission:
+1. Review each program and make sure you understand it.
+2. Run all 10 Python files on your computer.
+3. Confirm your name and roll number are correct.
+4. Create a public GitHub repository named Python-Practical-Khushi-Kumari-RU-25-10679.
+5. Upload the contents of this folder to the repository root.
+6. Submit the repository URL in the Google Form when it is shared.
